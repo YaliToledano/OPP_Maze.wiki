@@ -10,6 +10,8 @@ then call update every time something changes.
 
 ## other Methods:
 
-save - is used to create the actual file.
+playAutomatic creating a KML for the specified game number as automatic gameplay
+
+saveKML - is used to create the actual file.
 
 getKML - returns string of the kml.
