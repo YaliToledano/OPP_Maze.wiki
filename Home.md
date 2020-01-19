@@ -3,15 +3,21 @@ represents a game with a GUI on a weighted directed graph the goal of said game 
 scatted on the graph.
 there are 24 stages that can be solved manually by mouse clicks or automatically using our algorithm.
 
+uses a JAR as the game server.
 
 The project divides to 5 main packages 
 ### datastructers:
 robot,fruit,arena,DGraph,edge,node.
+all data structures for graphes are from last assigment at 
+[Assignment 2  ](https://github.com/RoiPeleg/OPP_DGraphs)
+only change is adding an init from json.
 ### algorithms:
 Graph_Algo, Game_Algo 
+graph algo is taken from assignment 2.
 ### gui: 
-GraphGUI
+GraphGUI - modified some parameters to fit better to current assignment 
+taken from assignment 
 ### utils:
 StdDraw, Range, Point3D
 ### gameClient:
-SimpleGameClient, myGameGUI
+SimpleGameClient - example of use the game server JAR, myGameGUI
