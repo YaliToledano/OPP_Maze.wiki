@@ -26,3 +26,7 @@ taken from assignment
 StdDraw, Range, Point3D
 ### gameClient:
 SimpleGameClient - example of use the game server JAR, myGameGUI
+
+
+
+NOTE ~! game might look laggy at times but it is intentional in order to minimize moves usage we update the server move call only when necessary.
