@@ -12,4 +12,4 @@
 | 20 | - | -  |- |
 | 23  | -  | -  | - |
 
-- = unkown server didn't save
+\- = unkown server didn't save
