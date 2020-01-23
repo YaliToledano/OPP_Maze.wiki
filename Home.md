@@ -33,4 +33,4 @@ responsible for DB data fetching
 
 added better game algorithms for gameAlgo
 
-**NOTE ~! game might look laggy at times but it is intentional in order to minimize moves usage we update the server move call only when necessary**
+# **NOTE ~! game might look laggy at times but it is intentional in order to minimize moves usage we update the server move call only when necessary**
